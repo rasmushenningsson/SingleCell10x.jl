@@ -9,7 +9,7 @@ A Julia package for loading 10x Single Cell RNA-seq and antibody count data.
 It supports loading of 10x ".h5" files as well as text-based ".mtx" and ".tsv/.csv" files.
 The count matrix can be transposed at load time and the data types of the matrix and annotations can be chosen conveniently.
 
-More information on the file formats can be found in the [10x Genomics offical documentation](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/output/overview).
+More information on the file formats can be found in the [10x Genomics offical documentation](https://www.10xgenomics.com/support/software/cell-ranger/latest/analysis/outputs/cr-outputs-overview).
 Note that this is an independent implementation - any bugs you find should be reported here, not to 10x Genomics.
 
 To analyze your Single Cell expression data in Julia, you can use [SingleCellProjections.jl](https://github.com/BioJulia/SingleCellProjections.jl).
